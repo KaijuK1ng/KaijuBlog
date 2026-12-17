@@ -1,3 +1,9 @@
+---
+layout: post
+category: fun
+published: true
+---
+
 <h3><img src="https://archives.bulbagarden.net/media/upload/thumb/1/17/Body01.png/32px-Body01.png" width="32" height="32" style="float:left;">Pokémon consisting of only a head</h3>
 
 <div class="roundy" style="text-align: center; padding: 2px; background-color: #444444; border: 3px solid #2C2C2C; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 2px; max-width: 1012px; margin-bottom: 1.5rem">
