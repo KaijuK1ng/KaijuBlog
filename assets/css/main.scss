@@ -9,8 +9,7 @@ li:has(> a > img) {
   margin-left: -1.2em;
 }
 
-li > img,
-li > a > img {
+.menu-icon {
   display: inline-block;
   width: 32px;
   height: 32px;
@@ -19,3 +18,20 @@ li > a > img {
   image-rendering: pixelated;
 }
 
+/* Trigger bounce when hovering over the icon OR the menu link */
+.menu-icon:hover,
+a:hover > .menu-icon {
+  animation: soft-bounce 0.5s ease;
+}
+
+@keyframes soft-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-5px);
+  }
+  70% {
+    transform: translateY(-2px);
+  }
+}
