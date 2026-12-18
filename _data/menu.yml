@@ -3,7 +3,7 @@
 
 entries:
   - title: info
-  image: /assets/images/umbreon.png
+    image: /assets/images/umbreon.png
     entries:
       - title: all my posts will be accessible here
       - title: homepage
