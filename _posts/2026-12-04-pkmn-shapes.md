@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "pokémon shapes"
 category: fun
 published: true
 ---

@@ -4,7 +4,7 @@ email: # email of site's author
 url: https://kaijuk1ng.github.io # root address of the site
 baseurl: "/KaijuBlog" # subpath of the site, e.g. "/blog" (leave it blank "" if you're site shouldn't use a subpath)
 description: > # description of the site (multiple lines allowed)
-  A collection of stuff I can't store on TH
+  A collection of stuff I can't or don't want to store on TH
 
 permalink: /:slug.html
 
@@ -27,6 +27,8 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jektex
+  - jemoji
+  - jekyll_download_link
 
 jektex:
   cache_dir: ".jektex-cache"
