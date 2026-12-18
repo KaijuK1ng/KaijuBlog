@@ -1,12 +1,19 @@
 <ul>
-  {%-for item in include.collection-%}
-    <li>
+{%- for item in include.collection -%}
+  <li>
+    {%- capture item_image -%}
+      {%- if item.image -%}
+        <img src="{{ item.image | relative_url }}" class="menu-icon">
+      {%- endif -%}
+    {%- endcapture -%}
+
     {%- if item.url -%}
-      <a href="{{ item.url }}">{{ item.title }}</a>
+      <a href="{{ item.url }}">{{ item_image }}{{ item.title }}</a>
     {%- else -%}
-      {{ item.title }}
+      {{ item_image }}{{ item.title }}
     {%- endif -%}
-    </li>
+  </li>
+
 
     {%-if item.post_list-%}
       {%
