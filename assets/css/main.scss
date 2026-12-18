@@ -3,13 +3,14 @@
 
 @import "no-style-please";
 
-li:has(> .menu-icon),
-li:has(> a > .menu-icon) {
+li:has(> img),
+li:has(> a > img) {
   list-style-type: none;
   margin-left: -1.2em;
 }
 
-.menu-icon {
+li > img,
+li > a > img {
   display: inline-block;
   width: 32px;
   height: 32px;
@@ -17,3 +18,4 @@ li:has(> a > .menu-icon) {
   margin-right: 8px;
   image-rendering: pixelated;
 }
+
