@@ -21,7 +21,7 @@ entries:
       category: scarfox
       show_more: true
       show_more_text: See more posts...
-      show_more_url: scarfox_archive.html
+      show_more_url: archive_scarfox.html
   
   - title: another list
     entries:
