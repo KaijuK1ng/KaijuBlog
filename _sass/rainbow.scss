@@ -1,0 +1,43 @@
+@font-face {
+  font-family: 'coolers';
+  src: url('/assets/fonts/coolers_south.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@keyframes rainbow {
+0% {color: #ff0000;}
+10% {color: #ff8000;}
+20% {color: #ffff00;}
+30% {color: #80ff00;}
+40% {color: #00ff00;}
+50% {color: #00ff80;}
+60% {color: #00ffff;}
+70% {color: #0080ff;}
+80% {color: #0000ff;}
+90% {color: #8000ff;}
+100% {color: #ff0080;}
+}
+
+/*PASTEL RAINBOW*/
+@keyframes pastelrainbow {
+0% {color: #ff9494; }
+16% {color: #ffbb94; }
+32% {color: #ffe194; }
+48% {color: #b1f2ba; }
+64% {color: #b8f5ff; }
+80% {color: #d8b8ff; }
+100% {color: #ffb8ee; }
+}
+
+#different {
+animation:pastelrainbow 2s infinite;
+font-weight: bold;
+font-size: 4.5em;
+font-family: coolers;
+text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black, 0 0, 0 0 2px #ff9494,
+-4px 5px 0 #ffbb94,
+-7px 11px 0 #ffe194,
+-12px 17px 0 #b8f5ff,
+-17px 23px 0 #d8b8ff;
+}
