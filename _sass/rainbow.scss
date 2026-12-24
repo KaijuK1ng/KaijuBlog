@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'coolers';
-  src: url('KaijuBlog/assets/fonts/cooler_south.ttf') format('truetype');
+  src: url('/KaijuBlog/assets/fonts/cooler_south.ttf') format('truetype');
 }
 
 @keyframes pastelrainbow {
@@ -14,7 +14,7 @@
 }
 
 #different {
-  animation: pastelrainbow 2s infinite linear;
+  animation: pastelrainbow 2s infinite;
   font-weight: 700;
   font-size: 4.5em;
   font-family: 'coolers', sans-serif;
