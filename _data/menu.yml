@@ -11,7 +11,7 @@ entries:
         url: https://sebecus.monster
     
   - title: all posts
-    image: /assets/images/umbreon.png
+    image: /assets/images/krookodile.png
     post_list:
       limit: 5
       show_more: true
@@ -33,4 +33,4 @@ entries:
           - title: example page
             url: about
 
-    -title: <img src="/KaijuBlog/assets/images/Umbreon_Smile.png" id="corner-mascot">
+  - title: <img src="/KaijuBlog/assets/images/Umbreon_Smile.png" id="corner-mascot">
