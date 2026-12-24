@@ -37,3 +37,20 @@ a:hover > .menu-icon {
 }
 
 ul > li:first-child { list-style-type: none; }
+
+/* Hide the bullet point for the last item in the homepage menu */
+body > main > div > ul > li:last-child {
+  list-style-type: none;
+}
+
+/* Pin the image to the bottom-right corner */
+#corner-mascot {
+  position: fixed;
+  bottom: 10px;      /* Distance from bottom edge (set to 0 to sit flush) */
+  right: 10px;       /* Distance from right edge (set to 0 to sit flush) */
+  width: 150px;      /* Adjust size as needed */
+  height: auto;
+  z-index: 100;      /* Keeps it above background elements */
+  pointer-events: none; /* Optional: lets users click links behind transparent parts of the image */
+}
+
