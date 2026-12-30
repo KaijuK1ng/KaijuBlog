@@ -19,6 +19,7 @@ entries:
       show_more_url: archive.html
 
   - title: posts by category
+    image: /assets/images/koraidon.gif
     post_list:
       category: scarfox
       show_more: true
